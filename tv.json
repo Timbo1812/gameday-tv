@@ -1,67 +1,7 @@
 {
-  "updated": "2026-12-02T18:16:05Z",
+  "updated": "2026-12-09T18:19:57Z",
   "about": "Bestätigte deutsche TV-Sender für einzelne Spiele der GameDay-App. Wird wöchentlich gepflegt. date = Spieltag in deutscher Zeit (Europe/Berlin), match = Wörter, die im Spieltitel vorkommen müssen.",
   "matches": [
-    {
-      "date": "2026-11-29",
-      "comp": "f1",
-      "match": [
-        "qatar"
-      ],
-      "session": "Rennen",
-      "name": "Sky Sport F1 / WOW",
-      "additional": "kein Free-TV (kein RTL-Live-Rennen)",
-      "note": "Großer Preis von Katar, So 17:00 Uhr: live und exklusiv bei Sky, nicht unter den RTL-Live-Rennen 2026.",
-      "source": "https://www.dslweb.de/formel-1-katar.php"
-    },
-    {
-      "date": "2026-11-29",
-      "comp": "nfl",
-      "match": [
-        "49ers",
-        "seahawks"
-      ],
-      "name": "RTL",
-      "additional": "Sky · RTL+ · NFL Game Pass (DAZN)",
-      "note": "Week 12, So 22:25 Uhr: ran.de-Wochenübersicht nennt Seahawks at 49ers live im Free-TV bei RTL und bei Sky.",
-      "source": "https://ran.joyn.de/sports/american-football/nfl/nfl-live-welche-spiele-werden-kostenlos-gezeigt-uebertragungen-in-woche12-im-free-tv-stream-ticker-173951"
-    },
-    {
-      "date": "2026-12-02",
-      "comp": "ger.dfb_pokal",
-      "match": [
-        "kaiserslautern",
-        "freiburg"
-      ],
-      "name": "Sky / WOW",
-      "additional": "Sky Sport 3 · Sky Go · nicht im Free-TV",
-      "note": "Achtelfinale, Mi 18:00 Uhr: bundesliga.com-TV-Plan nennt Sky Sport 3 und WOW.",
-      "source": "https://www.bundesliga.com/de/bundesliga/info/tv-plan"
-    },
-    {
-      "date": "2026-12-05",
-      "comp": "f1",
-      "match": [
-        "abu dhabi"
-      ],
-      "session": "Qualifying",
-      "name": "Sky Sport F1 / WOW",
-      "additional": "NITRO (Free-TV) · RTL+",
-      "note": "Qualifying zum GP Abu Dhabi, Sa 15:00 Uhr: live bei Sky, im Free-TV bei NITRO.",
-      "source": "https://www.dslweb.de/formel-1-abu-dhabi.php"
-    },
-    {
-      "date": "2026-12-05",
-      "comp": "ger.1",
-      "match": [
-        "freiburg",
-        "hoffenheim"
-      ],
-      "name": "Sky / WOW",
-      "additional": "Sky Sport Bundesliga · Sky Go",
-      "note": "13. Spieltag, Sa 15:30 Uhr: laut bundesliga.com-TV-Plan live bei Sky Sport Bundesliga und WOW.",
-      "source": "https://www.bundesliga.com/de/bundesliga/info/tv-plan"
-    },
     {
       "date": "2026-12-06",
       "comp": "f1",
@@ -85,6 +25,42 @@
       "additional": "RTL+ · NFL Game Pass (DAZN)",
       "note": "Week 13, So 19:00 Uhr: 49ers at Giants laut news.de und RTL-Programm live im Free-TV bei RTL.",
       "source": "https://www.news.de/sport/860228851/new-york-giants-san-francisco-49ers-live-tv-stream-und-uhrzeit-der-nfl-bei-rtl/1/"
+    },
+    {
+      "date": "2026-12-10",
+      "comp": "uefa.europa.conf",
+      "match": [
+        "freiburg",
+        "panathinaikos"
+      ],
+      "name": "Sky / RTL+",
+      "additional": "Sky Go · WOW · nicht im Free-TV",
+      "note": "Ligaphase, Do 18:45 Uhr: ran.de nennt Sky (Pay-TV) sowie Streams bei RTL+, Sky Go und WOW, kein Free-TV.",
+      "source": "https://ran.joyn.de/sports/fussball/conference-league/conference-league-live-sc-freiburg-vs-panathinaikos-athen-im-tv-livestream-und-ticker-226541"
+    },
+    {
+      "date": "2026-12-13",
+      "comp": "ger.1",
+      "match": [
+        "mainz",
+        "freiburg"
+      ],
+      "name": "DAZN",
+      "additional": "DAZN Unlimited · nicht bei Sky",
+      "note": "So 15:30 Uhr: DAZN zeigt Mainz 05 gegen SC Freiburg laut eigener Ankündigung live und exklusiv.",
+      "source": "https://www.dazn.com/de-DE/news/fussball/mainz-05-sc-freiburg-die-bundesliga-live-auf-dazn/19og6ja4k08zm1w523oavirmkn"
+    },
+    {
+      "date": "2026-12-13",
+      "comp": "nfl",
+      "match": [
+        "rams",
+        "49ers"
+      ],
+      "name": "RTL",
+      "additional": "Sky · RTL+ · NFL Game Pass (DAZN)",
+      "note": "Week 14, So 22:25 Uhr: ran.de-Wochenübersicht nennt Rams at 49ers live im Free-TV bei RTL und bei Sky.",
+      "source": "https://ran.joyn.de/sports/american-football/nfl/nfl-live-welche-spiele-werden-in-woche14-kostenlos-gezeigt-uebertragungen-im-free-tv-livestream-und-ticker-173951"
     }
   ]
 }
